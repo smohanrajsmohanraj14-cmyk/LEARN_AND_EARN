@@ -317,3 +317,31 @@ server, and disable debug mode.
   payouts by design.
 - The Flutter platform folders are generated with `flutter create .` because the
   repository ships the Dart source and configuration only.
+
+# LEARN AND EARN
+
+## About the Project
+Learn and Earn is a web-based application
+that helps users learn and earn rewards.
+
+## Technologies Used
+- Python Flask
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+## Features
+- User Registration and Login
+- Learning Modules
+- User Dashboard
+- Rewards System
+
+## Installation
+1. Download the project.
+2. Install Python requirements.
+3. Configure the database.
+4. Run the Flask application.
+
+## Project Type
+BCA Final Year Project
